@@ -1,5 +1,8 @@
 Welcome to the Monika wiki!
 
+1. [My Topic Title](#title-of-my-document)
+2. [My Topic Subtitle](#Sub-title)
+
 # Title of my document
 ## Sub-title
 Here is my documentation.
@@ -8,7 +11,7 @@ Here is my documentation.
 ---|---|---
 Monika|Monika2|Monika3
 
-![CopyImage](https://github.com/mbzaborska/Monika/commits?author=mbzaborska)
+![CopyImage](https://github.com/mbzaborska/Monika/blob/main/motorola_solutions_acquire_videotec.jpg)
 
 [Kontakt: mbzaborska@gmail.com](mailto:mbzaborska@gmail.com)
 
